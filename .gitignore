@@ -10,7 +10,19 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+dist-electron
+dist_electron
+release
+out
 *.local
+.env
+.env.*
+.eslintcache
+.stylelintcache
+.cache
+.vite
+coverage
+app-builder-cache
 
 # Editor directories and files
 .vscode/*
