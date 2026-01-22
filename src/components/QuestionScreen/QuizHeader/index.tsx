@@ -7,9 +7,15 @@ interface QuizHeaderProps {
   activeQuestion: number
   totalQuestions: number
   timer: number
+  isTimerEnabled: boolean
 }
 
-const QuizHeader: FC<QuizHeaderProps> = ({ activeQuestion, totalQuestions, timer }) => {
+const QuizHeader: FC<QuizHeaderProps> = ({
+  activeQuestion,
+  totalQuestions,
+  timer,
+  isTimerEnabled,
+}) => {
   return (
     <Flex spaceBetween gap="6px">
       <div>
@@ -21,7 +27,7 @@ const QuizHeader: FC<QuizHeaderProps> = ({ activeQuestion, totalQuestions, timer
         </span>
       </div>
       <Flex>
-        <Counter time={`${formatTime(timer)}`} />
+        <Counter time={isTimerEnabled ? `${formatTime(timer)}` : '∞'} />
       </Flex>
     </Flex>
   )

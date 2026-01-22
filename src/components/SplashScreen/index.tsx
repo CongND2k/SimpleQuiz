@@ -9,9 +9,9 @@ const SplashScreen = () => {
   useEffect(() => {
     const handleResize = () => {
       if (window.innerWidth < 900) {
-        setLogoSize(0.75)
+        setLogoSize(0.25)
       } else {
-        setLogoSize(1)
+        setLogoSize(.5)
       }
     }
 

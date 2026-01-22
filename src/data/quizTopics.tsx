@@ -1,5 +1,6 @@
 import { ReactNode } from 'react'
 import Angular from '../assets/icons/angular.svg?react'
+import BulbIcon from '../assets/icons/bulb.svg?react'
 import CSS from '../assets/icons/css-3.svg?react'
 import Django from '../assets/icons/dj.svg?react'
 import Gatsby from '../assets/icons/gatsby.svg?react'
@@ -8,7 +9,7 @@ import Kotlin from '../assets/icons/kotlin.svg?react'
 import Laravel from '../assets/icons/laravel.svg?react'
 import Python from '../assets/icons/python.svg?react'
 import ReactIcon from '../assets/icons/react.svg?react'
-import BulbIcon from '../assets/icons/bulb.svg?react'
+import quizTopicsData from './quizTopics.json'
 
 type QuizTopic = {
   title: string
@@ -16,51 +17,28 @@ type QuizTopic = {
   disabled?: boolean
 }
 
-export const quizTopics: QuizTopic[] = [
-  {
-    title: 'React',
-    icon: <ReactIcon />,
-  },
-  {
-    title: 'JavaScript',
-    icon: <JavaScript />,
-  },
-  {
-    title: 'Python',
-    icon: <Python />,
-  },
-  {
-    title: 'General Knowledge',
-    icon: <BulbIcon />,
-  },
-  {
-    title: 'Gatsby',
-    icon: <Gatsby />,
-    disabled: true,
-  },
-  {
-    title: 'Angular',
-    icon: <Angular />,
-    disabled: true,
-  },
-  {
-    title: 'Django',
-    icon: <Django />,
-    disabled: true,
-  },
-  {
-    title: 'CSS',
-    icon: <CSS />,
-    disabled: true,
-  },
-  {
-    title: 'Kotlin',
-    icon: <Kotlin />,
-    disabled: true,
-  },
-  {
-    title: 'Laravel',
-    icon: <Laravel />,
-    disabled: true,
-  },
-]
+type QuizTopicData = {
+  title: string
+  icon: string
+  disabled?: boolean
+}
+
+const iconMap: Record<string, ReactNode> = {
+  react: <ReactIcon />,
+  javascript: <JavaScript />,
+  python: <Python />,
+  'general-knowledge': <BulbIcon />,
+  gatsby: <Gatsby />,
+  angular: <Angular />,
+  django: <Django />,
+  css: <CSS />,
+  kotlin: <Kotlin />,
+  laravel: <Laravel />,
+}
+
+export const quizTopics: QuizTopic[] = (quizTopicsData as QuizTopicData[]).map(
+  (topic) => ({
+    ...topic,
+    icon: iconMap[topic.icon] ?? null,
+  })
+)

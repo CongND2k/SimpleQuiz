@@ -6,6 +6,7 @@ import { ScreenTypes } from '../../types'
 import QuestionScreen from '../QuestionScreen'
 import QuizDetailsScreen from '../QuizDetailsScreen'
 import QuizTopicsScreen from '../QuizTopicsScreen'
+import ReviewScreen from '../ReviewScreen'
 import ResultScreen from '../ResultScreen'
 import SplashScreen from '../SplashScreen'
 
@@ -22,6 +23,7 @@ function Main() {
     [ScreenTypes.SplashScreen]: <SplashScreen />,
     [ScreenTypes.QuizTopicsScreen]: <QuizTopicsScreen />,
     [ScreenTypes.QuizDetailsScreen]: <QuizDetailsScreen />,
+    [ScreenTypes.ReviewScreen]: <ReviewScreen />,
     [ScreenTypes.QuestionScreen]: <QuestionScreen />,
     [ScreenTypes.ResultScreen]: <ResultScreen />,
   }

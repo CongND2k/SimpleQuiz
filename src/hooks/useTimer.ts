@@ -1,34 +1,27 @@
 import { Dispatch, SetStateAction, useEffect } from 'react'
 
-interface QuizDetails {
-  totalTime: number
-}
-
 const useTimer = (
   timer: number,
-  quizDetails: QuizDetails,
-  setEndTime: (time: number) => void,
   setTimer: Dispatch<SetStateAction<number>>,
-  setShowTimerModal: (time: boolean) => void,
-  showResultModal: boolean
+  isPaused: boolean,
+  onExpire: () => void
 ) => {
   useEffect(() => {
-    if (timer <= 0) {
-      const timeTaken = quizDetails.totalTime
-      setEndTime(timeTaken)
-      setShowTimerModal(true)
-      setTimer(0)
+    if (isPaused) {
+      return
     }
-  }, [timer, quizDetails.totalTime, setEndTime, setShowTimerModal, setTimer])
 
-  useEffect(() => {
-    if (!showResultModal) {
-      const countTimer = setTimeout(() => {
-        setTimer((prevTimer) => prevTimer - 1)
-      }, 1000)
-      return () => clearTimeout(countTimer)
+    if (timer <= 0) {
+      onExpire()
+      return
     }
-  }, [timer, setTimer])
+
+    const countTimer = setTimeout(() => {
+      setTimer((prevTimer) => Math.max(prevTimer - 1, 0))
+    }, 1000)
+
+    return () => clearTimeout(countTimer)
+  }, [timer, setTimer, isPaused, onExpire])
 }
 
 export default useTimer

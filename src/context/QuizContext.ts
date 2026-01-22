@@ -4,7 +4,7 @@ import { QuizContextTypes, ScreenTypes } from '../types'
 export const initialState: QuizContextTypes = {
   currentScreen: ScreenTypes.SplashScreen,
   setCurrentScreen: () => {},
-  quizTopic: 'React',
+  quizTopic: 'Nhận thức chung',
   selectQuizTopic: () => {},
   questions: [],
   setQuestions: () => {},
@@ -14,11 +14,21 @@ export const initialState: QuizContextTypes = {
   setTimer: () => {},
   endTime: 0,
   setEndTime: () => {},
+  quizData: {},
+  quizMode: 'exam',
+  setQuizMode: () => {},
+  activeTotalQuestions: 0,
+  setActiveTotalQuestions: () => {},
+  activeTotalScore: 0,
+  setActiveTotalScore: () => {},
+  isTimerEnabled: true,
+  setIsTimerEnabled: () => {},
   quizDetails: {
     totalQuestions: 0,
     totalScore: 0,
     totalTime: 0,
-    selectedQuizTopic: 'React',
+    perQuestionTime: 15,
+    selectedQuizTopic: 'Nhận thức chung',
   },
 }
 

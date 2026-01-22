@@ -23,10 +23,10 @@ const QuizTopicsScreen: React.FC = () => {
           <AppLogo width={220} />
         </div>
         <h2 className="mb-5 text-center text-3xl font-bold">
-          WELCOME TO <HighlightedText> XEVEN QUIZ</HighlightedText>
+          CHÀO MỪNG ĐẾN THƯ VIỆN CÂU HỎI CỦA <HighlightedText>SƯ ĐOÀN 968</HighlightedText>
         </h2>
         <p className="text-center text-xl leading-7 font-medium">
-          Select topic below to start your Quiz.
+          Chọn chủ đề bên dưới để bắt đầu bài kiểm tra.
         </p>
         <div className="mt-10 mb-11 flex max-w-full flex-wrap justify-center gap-5 md:max-w-[60%] md:gap-7">
           {quizTopics.map(({ title, icon, disabled }) => (
@@ -51,7 +51,7 @@ const QuizTopicsScreen: React.FC = () => {
           ))}
         </div>
 
-        <Button text="Continue" onClick={goToQuizDetailsScreen} bold />
+        <Button text="Kiểm tra" onClick={goToQuizDetailsScreen} bold />
       </CenterCardContainer>
     </PageCenter>
   )

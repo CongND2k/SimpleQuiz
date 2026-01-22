@@ -1,10 +1,11 @@
 import { Dispatch, SetStateAction } from 'react'
-import { Question } from '../data/QuizQuestions'
+import { Question, Topic } from '../data/QuizQuestions'
 
 export enum ScreenTypes {
   SplashScreen,
   QuizTopicsScreen,
   QuizDetailsScreen,
+  ReviewScreen,
   QuestionScreen,
   ResultScreen,
 }
@@ -13,6 +14,8 @@ export interface Result extends Question {
   selectedAnswer: string[]
   isMatch: boolean
 }
+
+export type QuizMode = 'exam' | 'review'
 
 export type QuizContextTypes = {
   currentScreen: ScreenTypes
@@ -26,11 +29,21 @@ export type QuizContextTypes = {
   timer: number
   setTimer: Dispatch<SetStateAction<number>>
   endTime: number
-  setEndTime: (type: number) => void
+  setEndTime: Dispatch<SetStateAction<number>>
+  quizData: Record<string, Topic>
+  quizMode: QuizMode
+  setQuizMode: Dispatch<SetStateAction<QuizMode>>
+  activeTotalQuestions: number
+  setActiveTotalQuestions: Dispatch<SetStateAction<number>>
+  activeTotalScore: number
+  setActiveTotalScore: Dispatch<SetStateAction<number>>
+  isTimerEnabled: boolean
+  setIsTimerEnabled: Dispatch<SetStateAction<boolean>>
   quizDetails: {
     totalQuestions: number
     totalScore: number
     totalTime: number
+    perQuestionTime: number
     selectedQuizTopic: string
   }
 }

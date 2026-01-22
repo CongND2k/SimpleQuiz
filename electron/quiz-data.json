@@ -1,0 +1,1319 @@
+{
+  "Nhận thức chung": {
+    "topic": "NhanThucChung",
+    "level": "Beginner",
+    "totalQuestions": 6,
+    "totalScore": 60,
+    "totalTime": 60,
+    "questions": [
+      {
+        "question": "Câu 1: Theo Chỉ lệnh 900/CL-BTL ngày 29/5/2017 của Tư lệnh Quân khu, quy định thành phần trực SSCĐ gồm:\nA) Trực chỉ huy, Kíp trực ban nội vụ, Các đơn vị trực chiến.\nB) Trực chỉ huy, Các đơn vị trực chiến.\nC) Trực chỉ huy, Kíp trực ban tác chiến, Các đơn vị trực chiến.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 2: Theo Chỉ lệnh 900/CL-BTL ngày 29/5/2017 của Tư lệnh Quân khu, quy định thành phần kíp trực ban tác chiến gồm:\nA) Trực ban tác chiến, Trực ban Quân báo - Trinh sát, Trực ban Cơ yếu, Trực ban Phòng không.\nB) Trực ban tác chiến, Trực ban Quân báo - Trinh sát, Trực ban của các binh chủng và lực lượng bảo vệ, bảo đảm (nếu cần thiết).\nC) Trực ban tác chiến, Trực ban Quân báo - Trinh sát, Trực ban Cơ yếu, Trực ban Thông tin, Trực ban Phòng không.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 3: Đồng chí cho biết quy định về độ tuổi nhập ngũ đối với công dân khi thực hiện nghĩa vụ quân sự?\nA) Theo Luật nghĩa vụ quân sự năm 2015: Công dân đủ 18 tuổi được gọi nhập ngũ; độ tuổi gọi nhập ngũ từ đủ 18 tuổi đến hết 25 tuổi; công dân được đào tạo trình độ Cao đẳng, Đại học đã được tạm hoãn gọi nhập ngũ thì độ tuổi gọi nhập ngũ đến hết 27 tuổi.\nB) Theo Luật nghĩa vụ quân sự năm 2015: Công dân đủ 18 tuổi được gọi nhập ngũ; độ tuổi gọi nhập ngũ từ đủ 18 tuổi đến 25 tuổi; công dân được đào tạo trình độ Cao đẳng, Đại học đã được tạm hoãn gọi nhập ngũ thì độ tuổi gọi nhập ngũ đến hết 27 tuổi.\nC) Theo Luật nghĩa vụ quân sự năm 2015: Công dân đủ 18 tuổi được gọi nhập ngũ; độ tuổi gọi nhập ngũ từ đủ 18 tuổi đến hết 25 tuổi; công dân được đào tạo trình độ Cao đẳng, Đại học đã được tạm hoãn gọi nhập ngũ thì độ tuổi gọi nhập ngũ đến 27 tuổi.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 4: Đồng chí cho biết một trong những tiêu chuẩn sức khỏe khi tuyển chọn công dân nhập ngũ theo Thông tư 148, 68, 105, 106 của Bộ Quốc phòng.\nA) Tuyển chọn những công dân đạt sức khỏe loại 1, loại 2 và loại 3. Không gọi nhập ngũ đối với công dân nghiện các chất ma túy, tiền ma túy. Không gọi nhập ngũ vào Quân đội những công dân mắc tật khúc xạ cận thị 1.5 diop trở lên, viễn thị các mức độ; chỉ số BMI nhỏ hơn 18.0 hoặc lớn hơn 29.9\nB) Tuyển chọn những công dân đạt sức khỏe loại 1, loại 2 và loại 3. Không gọi nhập ngũ đối với công dân nghiện các chất ma túy, tiền ma túy. Không gọi nhập ngũ vào Quân đội những công dân mắc tật khúc xạ cận thị lớn hơn 1.5 diop trở lên, viễn thị các mức độ; chỉ số BMI nhỏ hơn 18.0 hoặc lớn hơn 29.9.\nC) Tuyển chọn những công dân đạt sức khỏe loại 1, loại 2 và loại 3. Không gọi nhập ngũ đối với công dân nghiện các chất ma túy, tiền ma túy. Không gọi nhập ngũ vào Quân đội những công dân mắc tật khúc xạ cận thị lớn hơn 1.5 diop trở lên, viễn thị các mức độ; chỉ số BMI nhỏ hơn 18.0 hoặc lớn hơn 28.8",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 5: Đồng chí cho biết Luật lực lượng dự bị động viên ban hành ngày/tháng/năm nào? Bố cục của Luật gồm bao nhiêu chương, bao nhiêu điều?\nA) Luật lực lượng dự bị động viên ban hành ngày 03 tháng 12 năm 2019. Bố cục Luật lực lượng dự bị động viên gồm có 05 Chương, 41 Điều.\nB) Luật lực lượng dự bị động viên ban hành ngày 03 tháng 11 năm 2019. Bố cục Luật lực lượng dự bị động viên gồm có 05 Chương, 41 Điều.\nC) Luật lực lượng dự bị động viên ban hành ngày 03 tháng 12 năm 2019. Bố cục Luật lực lượng dự bị động viên gồm có 05 Chương, 42 Điều.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 6: Đồng chí cho biết Văn bản quy định chế độ nghỉ phép đối với HSQ, BS phục vụ tại ngũ? Một trong những nội dung quy định chế độ nghỉ phép đối với HSQ, BS phục vụ tại ngũ.\nA) Nghị định số 27/2016/NĐ-CP ngày 06/4/2016 quy định một số chế độ, chính sách đối với HSQ, BS phục vụ tại ngũ, xuất ngũ và thân nhân của HSQ, BS tại ngũ. HSQ, BS phục vụ tại ngũ từ tháng thứ mười ba trở đi thì được nghỉ phép năm; thời gian nghỉ là 11 ngày (không kể ngày đi và về) và được thanh toán tiền tàu, xe, tiền phụ cấp đi đường theo quy định hiện hành.\nB) Nghị định số 27/2016/NĐ-CP ngày 06/4/2016 quy định một số chế độ, chính sách đối với HSQ, BS phục vụ tại ngũ, xuất ngũ và thân nhân của HSQ, BS tại ngũ. HSQ, BS phục vụ tại ngũ từ tháng thứ mười ba trở đi thì được nghỉ phép năm; thời gian nghỉ là 10 ngày và được thanh toán tiền tàu, xe, tiền phụ cấp đi đường theo quy định hiện hành.\nC) Nghị định số 27/2016/NĐ-CP ngày 06/4/2016 quy định một số chế độ, chính sách đối với HSQ, BS phục vụ tại ngũ, xuất ngũ và thân nhân của HSQ, BS tại ngũ. HSQ, BS phục vụ tại ngũ từ tháng thứ mười ba trở đi thì được nghỉ phép năm; thời gian nghỉ là 10 ngày (không kể ngày đi và về) và được thanh toán tiền tàu, xe, tiền phụ cấp đi đường theo quy định hiện hành.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 7: Đồng chí cho biết sổ đăng ký thống kê trang bị cấp đại đội và tương đương gồm có mấy nội dung? Gồm những nội dung nào?\nA) Công tác đăng ký thống kê trang bị cấp đại đội và tương đương gồm có 5 nội dung, Cụ thể: Tổng hợp tình hình thực lực trang bị hàng tháng; Theo dõi tình hình tăng giảm; Theo dõi tình hình mất mát, hư hỏng; Nhận xét công tác trang bị; Bào giao.\nB) Công tác đăng ký thống kê trang bị cấp đại đội và tương đương gồm có 6 nội dung, Cụ thể: Tổng hợp tình hình thực lực trang bị hàng tháng; Theo dõi tình hình tăng giảm; Theo dõi tình hình mất mát, hư hỏng; Danh sách cá nhân và tập thể giữ các loại trang bị; Nhận xét công tác trang bị; Bào giao.\nC) Công tác đăng ký thống kê trang bị cấp đại đội và tương đương gồm có 7 nội dung, Cụ thể: Tổng hợp tình hình thực lực trang bị hàng tháng; Theo dõi tình hình tăng giảm; Theo dõi tình hình mất mát, hư hỏng; Đề nghị bổ sung, thu hồi trang bị; Danh sách cá nhân và tập thể giữ các loại trang bị; Nhận xét công tác trang bị; Bào giao.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 8: Đồng chí cho biết yêu cầu huấn luyện Sỹ quan theo Công văn số 3831/QK-TM ngày 15/12/2025 v/v dự báo nhiệm vụ QS-QP năm 2026 là:\nA) Sỹ quan các cấp: Dưới 45 tuổi huấn luyện và kiểm tra bắn súng ngắn K54 bài 2, sỹ quan từ 45 tuổi trở lên huấn luyện và kiểm tra bắn súng ngắn K54 bài 2b (theo điều kiện bài bắn nâng cao năm 2024).\nB) Sỹ quan các cấp: Dưới 45 tuổi huấn luyện và kiểm tra bắn súng ngắn K54 bài 1, sỹ quan từ 45 tuổi trở lên huấn luyện và kiểm tra bắn súng ngắn K54 bài 1b.\nC) Sỹ quan các cấp: Từ 45 tuổi trở xuống huấn luyện và kiểm tra bắn súng ngắn K54 bài 2, sỹ quan trên 45 tuổi huấn luyện và kiểm tra bắn súng ngắn K54 bài 2b (theo điều kiện bài bắn nâng cao năm 2024).",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 9: Đồng chí cho biết một trong những nội dung huấn luyện Sỹ quan theo Công văn số 3831/QK-TM ngày 15/12/2025 v/v dự báo nhiệm vụ QS-QP năm 2026 là:\nA) 100% cán bộ huấn luyện được theo phân cấp, trong đó: 80% trở lên cán bộ tiểu đoàn và tương đương, 75% trở lên cán bộ đại đội, trung đội và tương đương đạt khá, giỏi; có 35% trở lên đạt giỏi.\nB) 100% cán bộ huấn luyện được theo phân cấp, trong đó: 80% trở lên cán bộ tiểu đoàn và tương đương, 75% trở lên cán bộ đại đội, trung đội và tương đương đạt khá, giỏi; có 40% trở lên đạt giỏi.\nC) 100% cán bộ huấn luyện được theo phân cấp, trong đó: 85% trở lên cán bộ tiểu đoàn và tương đương, 80% trở lên cán bộ đại đội, trung đội và tương đương đạt khá, giỏi; có 40% trở lên đạt giỏi.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 10: Theo chương trình huấn luyện cơ bản các đơn vị BB, BBCG năm 2021, đối tượng huấn luyện 8 ngày/tháng là:\nA) Đơn vị vừa huấn luyện vừa làm nhiệm vụ chiến đấu, gồm: Hải đoàn, hải đội, đồn, trạm Biên phòng, Cảnh sát biển, Tác chiến điện tử, Tác chiến không gian mạng; đơn vị bảo quản; vận tải cấp chiến dịch, chiến thuật,...\nB) Đơn vị xây dựng công trình chiến đấu, đoàn kinh tế quốc phòng; đơn vị bảo đảm TTLL, kinh tế quốc phòng; bệnh viện, kho, trạm; phân đội vệ binh, nấu ăn các cấp; các đơn vị khối bờ CSB, vận tải cấp chiến lược, phục vụ cơ quan cấp trung đoàn và tương đương trở lên,...\nC) Đơn vị đủ quân SSCĐ.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 11: Theo chương trình huấn luyện cơ bản các đơn vị BB, BBCG năm 2021, đối tượng huấn luyện 4 ngày/tháng là:\nA) Đơn vị vừa huấn luyện vừa làm nhiệm vụ chiến đấu, gồm: Hải đoàn, hải đội, đồn, trạm Biên phòng, Cảnh sát biển, Tác chiến điện tử, Tác chiến không gian mạng; đơn vị bảo quản; vận tải cấp chiến dịch, chiến thuật,...\nB) Đơn vị xây dựng công trình chiến đấu, đoàn kinh tế quốc phòng; đơn vị bảo đảm TTLL, kinh tế quốc phòng; bệnh viện, kho, trạm; phân đội vệ binh, nấu ăn các cấp; các đơn vị khối bờ CSB, vận tải cấp chiến lược, phục vụ cơ quan cấp trung đoàn và tương đương trở lên,...\nC) Đơn vị đủ quân SSCĐ.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 12: Các tố chất thể lực của quân nhân rèn luyện theo chuẩn gồm:\nA) Tố chất nhanh, sức mạnh, sức bền.\nB) Tố chất nhanh, mềm dẻo, sức mạnh, sức bền.\nC) Tố chất nhanh, khéo léo, mềm dẻo, sức mạnh, sức bền.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 13: Một trong những tính năng cơ bản của vũ khí phá vật cản FMV-B1 là:\nA) Tầm bắn xa nhất: 260m; Tổng khối lượng: 380 kg; Khối lượng mỗi mô-đun: 25 kg.\nB) Tầm bắn xa nhất: 235m; Tổng khối lượng: 380 kg; Khối lượng mỗi mô-đun: 25 kg.\nC) Tầm bắn xa nhất: 235m; Tổng khối lượng: 380 kg; Khối lượng mỗi mô-đun: 20 kg.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 14: Theo chương trình huấn luyện cơ bản các đơn vị BB, BBCG năm 2021, thời gian huấn luyện sỹ quan chỉ huy và cơ quan là 65 ngày/năm, trong đó:\nA) Học chính trị, pháp luật và nghị quyết: 30 ngày; Huấn luyện quân sự: 16 ngày; Huấn luyện hậu cần: 01 ngày; Huấn luyện kỹ thuật: 01 ngày; Tập huấn cán bộ: 07 ngày; Diễn tập CH-CQ: 10 ngày.\nB) Học chính trị, pháp luật và nghị quyết: 30 ngày; Huấn luyện quân sự: 14 ngày; Huấn luyện hậu cần: 02 ngày; Huấn luyện kỹ thuật: 02 ngày; Tập huấn cán bộ: 07 ngày; Diễn tập CH-CQ: 10 ngày.\nC) Học chính trị, pháp luật và nghị quyết: 30 ngày; Huấn luyện quân sự: 14 ngày; Huấn luyện hậu cần: 03 ngày; Huấn luyện kỹ thuật: 03 ngày; Tập huấn cán bộ: 05 ngày; Diễn tập CH-CQ: 10 ngày.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 15: Tiểu đội vận tải, Trung đội phục vụ của dBB thuộc đối tượng huấn luyện nào:\nA) Tiểu đội vận tải: 08 ngày/tháng; Trung đội phục vụ: 04 ngày/tháng.\nB) 08 ngày/tháng.\nC) 04 ngày/tháng.\nD) Tiểu đội vận tải: 04 ngày/tháng; Trung đội phục vụ: 08 ngày/tháng.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 16: Đồng chí cho thời gian bắt đầu huấn luyện và thời gian huấn luyện CSM theo Công văn số 1567/QK-TM ngày 05/11/2025 v/v dự báo nhiệm vụ huấn luyện chiến đấu năm 2026 là:\nA) 02/3/2026 và 09/3-09/6/2026.\nB) 01/3/2026 và 05/3-05/6/2026.\nC) 02/3/2026 và 02/3-02/6/2026.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 17: Theo Điều lệnh chiến đấu cấp Tiểu đoàn bộ binh năm 2018 có bao nhiêu nhiệm vụ, gồm những nhiệm vụ gì:\nA) 4 nhiệm vụ: Chiến đấu tiên công, Chiến đấu phòng ngự, Đổ bộ đường không, Nhiệm vụ khác.\nB) 3 nhiệm vụ: Chiến đấu tiên công, Chiến đấu phòng ngự, Nhiệm vụ khác.\nC) 2 nhiệm vụ: Chiến đấu tiên công, Chiến đấu phòng ngự.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 18: Theo Công văn số 6768/TM-TC ngày 21/11/2025 của BTTM V/v tổ chức các cuộc diễn tập theo tình huống, trong điều kiện thời gian chuẩn bị ngắn (gấp), thời gian chuẩn bị diễn tập cấp chiến thuật:\nA) 04 - 06 ngày, đêm.\nB) 03 - 05 ngày, đêm.\nC) 02 - 03 ngày, đêm.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 19: Theo Công văn số 6768/TM-TC ngày 21/11/2025 của BTTM V/v tổ chức các cuộc diễn tập theo tình huống, trong điều kiện thời gian chuẩn bị ngắn (gấp), thời gian tổ chức chuẩn bị chiến đấu:\nA) N-4.\nB) N-5.\nC) N-6.\nD) N-7.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "D"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 20: Theo Công văn số 6768/TM-TC ngày 21/11/2025 của BTTM V/v tổ chức các cuộc diễn tập theo tình huống, trong điều kiện thời gian chuẩn bị ngắn (gấp), chuyển trạng thái SSCĐ từ thường xuyên lên cao thời gian tác chiến từ ngày:\nA) N-10.\nB) N-15.\nC) N-90.\nD) N-20.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "D"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 21: Theo Công văn số 6768/TM-TC ngày 21/11/2025 của BTTM V/v tổ chức các cuộc diễn tập theo tình huống, trong điều kiện thời gian chuẩn bị ngắn (gấp), chuyển trạng thái SSCĐ từ cao lên toàn bộ thời gian tác chiến từ ngày:\nA) N-20.\nB) N-15.\nC) N-70.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 22: Điều lệnh quản lý bộ đội QĐND Việt Nam năm 2025 quy định thời gian làm việc từng mùa là:\nA) Mùa nóng từ 16/4 đến 31/10; mùa lạnh từ 01/11 đến 15/4 năm sau.\nB) Mùa nóng từ 01/4 đến 31/10; mùa lạnh từ 01/11 đến 31/3 năm sau.\nC) Mùa nóng từ 16/4 đến 31/10; mùa lạnh từ 01/11 đến 31/3 năm sau.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 23: Đ/c hãy cho biết theo Điều lệnh quản lý bộ đội Quân đội Nhân dân Việt Nam xuất bản năm 2025, khái niệm nào sau đây là đúng?\nA) Quan hệ cấp trên, cấp dưới thuộc quyền là quan hệ giữa người chỉ huy và đơn vị thuộc quyền.\nB) Quan hệ cấp trên, cấp dưới thuộc quyền là quan hệ giữa quân nhân giữ chức vụ chỉ huy với cơ quan, đơn vị.\nC) Quan hệ cấp trên, cấp dưới thuộc quyền là quan hệ giữa người chỉ huy với cơ quan, đơn vị.\nD) Quan hệ cấp trên, cấp dưới thuộc quyền là quan hệ giữa quân nhân giữ chức vụ chỉ huy một đơn vị nhất định với mọi quân nhân thuộc biên chế trong đơn vị đó. Người chỉ huy và chính ủy, chính trị viên gần nhất là cấp trên trực tiếp.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "D"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 24: Điều lệnh quản lý bộ đội QĐND Việt Nam năm 2025 quy định trang phục quân đội gồm:\nA) Quân phục dự lễ; quân phục thường dùng; quân phục giã chiến; quân phục nghiệp vụ, công tác.\nB) Quân phục dự lễ; quân phục thường dùng; quân phục giã chiến; quân phục nghiệp vụ; trang phục công tác.\nC) Quân phục dự lễ; quân phục thường dùng; quân phục giã chiến; quân phục nghiệp vụ; quân phục công tác.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 25: Điều lệnh quản lý bộ đội QĐND Việt Nam năm 2025 quy định thời gian đọc báo nghe tin là:\nA) 10 phút.\nB) 20 phút.\nC) 25 phút.\nD) 15 phút.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "D"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 26: Điều lệnh quản lý bộ đội QĐND Việt Nam năm 2025 quy định:\nA) Thời gian học tập, sinh hoạt mỗi buổi tối không quá 2 giờ.\nB) Những đêm trước ngày nghỉ có thể ngủ muộn hơn, nhưng không quá 23 giờ và sáng hôm sau thức dậy không quá 7 giờ.\nC) Những đêm trước ngày nghỉ có thể ngủ muộn hơn, nhưng không quá 23 giờ và sáng hôm sau thức dậy không quá 6 giờ 30 phút.\nD) Cả a và b.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "D"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 27: Điều lệnh quản lý bộ đội QĐND Việt Nam năm 2025 quy định thời gian bảo quản vũ khí, khí tài, trang bị ngày, tuần:\nA) Hàng ngày: Vũ khí bộ binh bảo quản 15 phút, vũ khí, trang bị kỹ thuật khác, khí tài phức tạp bảo quản 30 phút vào giờ thứ 8; hàng tuần: Vũ khí bộ binh bảo quản 40 phút, vũ khí, trang bị kỹ thuật khác, khí tài phức tạp bảo quản từ 3 đến 5 giờ vào ngày làm việc cuối tuần.\nB) Hàng ngày: Vũ khí bộ binh bảo quản 15 phút, vũ khí, trang bị kỹ thuật khác, khí tài phức tạp bảo quản 30 phút vào giờ thứ 8; hàng tuần: Vũ khí bộ binh bảo quản 30 phút, vũ khí, trang bị kỹ thuật khác, khí tài phức tạp bảo quản từ 3 đến 5 giờ vào ngày cuối tuần.\nC) Hàng ngày: Vũ khí bộ binh bảo quản 30 phút, vũ khí, trang bị kỹ thuật khác, khí tài phức tạp bảo quản 45 phút vào giờ thứ 8; hàng tuần: Vũ khí bộ binh bảo quản 40 phút, vũ khí, trang bị kỹ thuật khác, khí tài phức tạp bảo quản từ 3 đến 5 giờ vào ngày làm việc cuối tuần.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 28: Mục 2 - Chương IV - Điều lệnh QLBĐ QĐND Việt Nam quy định: Thứ tự các chế độ trong ngày:\nA) Treo Quốc kỳ. Thức dậy. Thể dục sáng. Kiểm tra sáng. Ăn uống. Học tập. Bảo quản VK, khí tài, trang bị. Thể thao TGSX. Đọc báo, nghe tin. Điểm danh, điểm quân số. Ngủ nghỉ.\nB) Treo Quốc kỳ. Thức dậy. Thể dục sáng. Kiểm tra sáng. Học tập. Ăn uống. Bảo quản VK, khí tài, trang bị. Thể thao TGSX. Đọc báo, nghe tin. Điểm danh, điểm quân số. Ngủ nghỉ.\nC) Treo Quốc kỳ. Thức dậy. Thể dục sáng. Kiểm tra sáng. Ăn uống. Học tập. Ăn uống. Thể thao TGSX. Bảo quản VK, khí tài, trang bị. Đọc báo, nghe tin. Điểm danh, điểm quân số. Ngủ nghỉ.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 29: Điều 36 - Điều lệnh QLBĐ QĐND Việt Nam quy định: Quân nhân\nA) Đầu tóc phải gọn gàng, không xăm chàm trên thân thể, chỉ được nhuộm tóc màu đen.\nB) Nam quân nhân tóc mai, tóc gáy cắt ngắn, không để râu. Nữ quân nhân khi mặc quân phục phải búi tóc gọn gàng sau gáy, búi tóc được buộc trong túi lưới màu đen, không ảnh hưởng tới tác phong khi đội mũ.\nC) Cả hai quy định trên.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 30: Điều 51 - Điều lệnh quản lý QĐND Việt Nam năm 2025 quy định thời gian kiểm tra sáng là:\nA) 10 phút.\nB) 05 phút.\nC) 15 phút.\nD) 20 phút.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 31: Điều 54 - Điều lệnh quản lý QĐND Việt Nam năm 2025 quy định thời gian bảo quản vũ khí, khí tài, trang bị hàng tuần là:\nA) Vũ khí bộ binh bảo quản 40 phút; vũ khí, trang bị, khí tài phức tạp bảo quản 3-5 giờ; thời gian bảo quản vào cuối ngày làm việc cuối tuần.\nB) Vũ khí bộ binh bảo quản 30 phút; vũ khí, trang bị, khí tài phức tạp bảo quản 3-5 giờ; thời gian bảo quản vào cuối ngày làm việc cuối tuần.\nC) Vũ khí bộ binh bảo quản 15 phút; vũ khí, trang bị, khí tài phức tạp bảo quản 30 phút; thời gian bảo quản vào giờ thứ 8.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 32: Điều 60 - Điều lệnh QLBĐ QĐND Việt Nam quy định: Chế độ thông báo chính trị đối với sĩ quan, QNCN, công chức quốc phòng, công nhân viên quốc phòng hàng tháng:\nA) 2 lần (02 giờ)/ tháng được tính vào thời gian làm việc chính thức do cấp trung đoàn và tương đương trở lên tổ chức.\nB) 2 lần (01 giờ)/ tháng không tính vào thời gian làm việc chính thức do cấp trung đoàn và tương đương trở lên tổ chức.\nC) 1 lần (02 giờ)/ tháng không tính vào thời gian làm việc chính thức do cấp trung đoàn và tương đương trở lên tổ chức.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 33: Điều 72 - Điều lệnh QLBĐ QĐND Việt Nam quy định: Có mấy hình thức báo động?\nA) 3 hình thức.\nB) 4 hình thức.\nC) 5 hình thức.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 34: Điều 185 - Điều lệnh QLBĐ QĐND Việt Nam quy định: Căn cứ xét khen thưởng:\nA) Tiêu chuẩn khen thưởng.\nB) Phạm vi mức độ ảnh hưởng của thành tích.\nC) Trách nhiệm và hoàn cảnh khi lập được thành tích.\nD) Cả 3 nội dung trên.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "D"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 35: Đ/c cho biết theo thông tư 143/2023/TT-BQP; thứ tự mức độ các hình thức kỷ luật đối với sĩ quan?\nA) Khiển trách; Cảnh cáo; Hạ bậc lương; Giáng chức; Cách chức; Giáng cấp bậc quân hàm; Tước quân hàm sĩ quan; Tước danh hiệu quân nhân.\nB) Khiển trách; Cảnh cáo; Hạ bậc lương; Giáng cấp bậc quân hàm; Giáng chức; Cách chức; Tước quân hàm sĩ quan; Tước danh hiệu quân nhân.\nC) Khiển trách; Cảnh cáo; Cách chức; Hạ bậc lương; Giáng cấp bậc quân hàm; Giáng chức; Tước quân hàm sĩ quan; Tước danh hiệu quân nhân.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 36: Đ/c cho biết theo Điều 15: Thông tư 143/2023/TT-BQP; quy định về chống mệnh lệnh:\nA) Không chấp hành mệnh lệnh hoặc không thực hiện nhiệm vụ khi người chỉ huy trực tiếp hoặc cấp có thẩm quyền giao thì bị kỷ luật cảnh cáo.\nB) Không chấp hành mệnh lệnh hoặc không thực hiện nhiệm vụ khi người chỉ huy trực tiếp hoặc cấp có thẩm quyền giao mà chưa đến mức bị truy cứu trách nhiệm hình sự thì bị kỷ luật cảnh cáo hoặc hạ bậc lương, giáng cấp bậc quân hàm.",
+        "image": "",
+        "choices": [
+          "A",
+          "B"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 37: Điều 26 - Thông tư 143/2023/TT-BQP quy định: Vi phạm các quy định về trực chiến, trực chỉ huy, trực ban, trực nghiệp vụ?\nA) Tự ý bỏ vị trí hoặc không hoàn thành nhiệm vụ được giao thì bị kỷ luật khiển trách hoặc cảnh cáo.\nB) Tự ý bỏ vị trí hoặc không hoàn thành nhiệm vụ được giao thì bị kỷ luật khiển trách.\nC) Tự ý bỏ vị trí hoặc không hoàn thành nhiệm vụ được giao thì bị kỷ luật cảnh cáo.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 38: Điều 35 - Thông tư 143/2023/TT-BQP quy định: Chiếm đoạt tài sản?\nA) Lợi dụng chức vụ, quyền hạn hoặc dùng các thủ đoạn khác để chiếm đoạt tài sản của Nhà nước, tổ chức, công dân có giá trị dưới 2.000.000 (hai triệu) đồng thì bị kỷ luật từ khiển trách, cảnh cáo đến hạ bậc lương.\nB) Lợi dụng chức vụ, quyền hạn hoặc dùng các thủ đoạn khác để chiếm đoạt tài sản của Nhà nước, tổ chức, công dân có giá trị dưới 2.000.000 (hai triệu) đồng thì bị kỷ luật khiển trách.\nC) Lợi dụng chức vụ, quyền hạn hoặc dùng các thủ đoạn khác để chiếm đoạt tài sản của Nhà nước, tổ chức, công dân có giá trị dưới 2.000.000 (hai triệu) đồng thì bị kỷ luật từ cảnh cáo đến hạ bậc lương.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 39: Điều 40 - Thông tư 143/2023/TT-BQP quy định: Vi phạm liên quan đến ma túy?\nA) Người có các hành vi vi phạm liên quan đến ma túy như: Tàng trữ, mua bán, vận chuyển, tổ chức sử dụng, sử dụng trái phép chất ma túy thì bị kỷ luật tước danh hiệu quân nhân, buộc thôi việc.\nB) Sử dụng trái phép các chất ma túy thì bị kỷ luật tước danh hiệu quân nhân, buộc thôi việc.\nC) Sử dụng trái phép các chất ma túy thì bị kỷ luật cách chức hoặc giáng cấp bậc quân hàm.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 40: Điều 42 - Thông tư 143/2023/TT-BQP quy định: Đánh bạc, tổ chức đánh bạc, gá bạc; cho vay nặng lãi?\nA) Đánh bạc, tổ chức đánh bạc, gá bạc trái phép; cho vay nặng lãi dưới bất kỳ hình thức nào, thì bị kỷ luật khiển trách hoặc cảnh cáo.\nB) Đánh bạc, tổ chức đánh bạc, gá bạc trái phép; cho vay nặng lãi dưới bất kỳ hình thức nào, thì bị kỷ luật khiển trách.\nC) Đánh bạc, tổ chức đánh bạc, gá bạc trái phép; cho vay nặng lãi dưới bất kỳ hình thức nào, thì bị kỷ luật cảnh cáo.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 41: Mục 1, Điều 41 - Thông tư 143/2023/TT-BQP quy định: Quản lý, sử dụng trang bị, hạ tầng công nghệ thông tin sai quy định để xảy ra mất mát, hư hỏng hoặc làm các hệ thống thông tin của cơ quan, đơn vị không hoạt động, mất an toàn thông tin, an ninh mạng thì bị kỷ luật?\nA) Khiển trách, cảnh cáo, hạ bậc lương đến giáng chức, cách chức.\nB) Khiển trách; cảnh cáo; giáng chức; cách chức; hạ bậc lương; giáng cấp bậc quân hàm; tước quân hàm sĩ quan; tước danh hiệu quân nhân.\nC) Khiển trách; cảnh cáo; hạ bậc lương; giáng chức; giáng cấp bậc quân hàm; cách chức; tước quân hàm sĩ quan; tước danh hiệu quân nhân.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 42: Mục 1, Điều 41 - Thông tư 143/2023/TT-BQP quy định: Sử dụng các trang thiết bị công nghệ thông tin, thiết bị di động thông minh có truy cập vào Internet để tạo lập, xử lý, lưu trữ hoặc cung cấp, trao đổi các tài liệu quân sự có nội dung chưa được phép phổ biến trên mạng Internet và các phương tiện thông tin đại chúng; thông tin kích động bạo lực, đồi trụy, mê tín dị đoan:\nA) Khiển trách, cảnh cáo, hạ bậc lương đến giáng chức, cách chức.\nB) Khiển trách; cảnh cáo; giáng chức; cách chức; hạ bậc lương; giáng cấp bậc quân hàm; tước quân hàm sĩ quan; tước danh hiệu quân nhân.\nC) Khiển trách; cảnh cáo; hạ bậc lương; giáng chức; giáng cấp bậc quân hàm; cách chức; tước quân hàm sĩ quan; tước danh hiệu quân nhân.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 43: Mục 2, Điều 41 - Thông tư 143/2023/TT-BQP quy định: Sử dụng các trang thông tin điện tử, các mạng xã hội để thực hiện hành vi đăng tải, phát tán, bình luận, chia sẻ những thông tin trái quan điểm, đường lối của Đảng, chính sách pháp luật của Nhà nước; thông tin liên quan đến bí mật Nhà nước, bí mật quân sự; tin có nội dung xuyên tạc, bịa đặt, xúc phạm danh dự cá nhân, uy tín tổ chức làm ảnh hưởng xấu đến hình ảnh quân nhân, đơn vị; tham gia các diễn đàn, nhóm liên quan đến tội phạm, tổ chức phản động, chống đối chính trị thì bị kỷ luật?\nA) Từ giáng cấp bậc quân hàm đến tước danh hiệu quân nhân, buộc thôi việc.\nB) Khiển trách; cảnh cáo; giáng chức; cách chức; hạ bậc lương; giáng cấp bậc quân hàm; tước quân hàm sĩ quan; tước danh hiệu quân nhân.\nC) Khiển trách; cảnh cáo; hạ bậc lương; giáng chức; giáng cấp bậc quân hàm; cách chức; tước quân hàm sĩ quan; tước danh hiệu quân nhân.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 44: Điều 47 - Thông tư 143/2023/TT-BQP quy định: Trình tự, thủ tục chung trong xử lý kỷ luật?\nA) Tổ chức sinh hoạt (họp) kiểm điểm (1); Xác minh, kết luận về hành vi vi phạm kỷ luật (2); Báo cáo cấp ủy (chi bộ) đảng có thẩm quyền xem xét, thông qua (3); Ra quyết định kỷ luật hoặc đề nghị cấp có thẩm quyền ra quyết định theo quyền hạn phân cấp (4); Công bố quyết định kỷ luật, báo cáo lên trên và lưu trữ hồ sơ ở đơn vị (5).\nB) Người vi phạm phải tự kiểm điểm bằng văn bản, trước tập thể cơ quan, đơn vị và tự nhận hình thức kỷ luật (1); Xác minh, kết luận về hành vi vi phạm kỷ luật (2); Báo cáo cấp ủy (chi bộ) đảng có thẩm quyền xem xét, thông qua (3); Ra quyết định kỷ luật hoặc đề nghị cấp có thẩm quyền ra quyết định theo quyền hạn phân cấp (4); Công bố quyết định kỷ luật, báo cáo lên trên và lưu trữ hồ sơ ở đơn vị (5).\nC) Người vi phạm phải tự kiểm điểm bằng văn bản, trước tập thể cơ quan, đơn vị và tự nhận hình thức kỷ luật (1); Tập thể cơ quan, đơn vị đóng góp ý kiến (2); Kiểm tra, xác minh (3); kết luận về hành vi vi phạm kỷ luật (4); Báo cáo cấp ủy (chi bộ) đảng có thẩm quyền xem xét, thông qua (5); Ra quyết định kỷ luật hoặc đề nghị cấp có thẩm quyền ra quyết định theo quyền hạn phân cấp (6); Công bố quyết định kỷ luật, báo cáo lên trên và lưu trữ hồ sơ ở đơn vị (7).",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 45: Đồng chí cho biết tên Chỉ thị số 11/CT-TM ngày 12/4/2023 của Tổng Tham mưu trưởng? Gồm có bao nhiêu nội dung?\nA) Chỉ thị về việc nâng cao chất lượng xây dựng chính quy, quản lý kỷ luật trong toàn quân; gồm có 06 nội dung.\nB) Chỉ thị về việc nâng cao chất lượng xây dựng chính quy, rèn luyện kỷ luật trong toàn quân; gồm có 06 nội dung.\nC) Chỉ thị về việc nâng cao chất lượng xây dựng chính quy, quản lý kỷ luật trong toàn quân; gồm có 05 nội dung.\nD) Chỉ thị về việc nâng cao chất lượng xây dựng chính quy, rèn luyện kỷ luật trong toàn quân; gồm có 05 nội dung.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 46: Đồng chí cho biết Chỉ thị số 11/CT-TM ngày 12/4/2023 của Tổng Tham mưu trưởng quy định đối với cán bộ huấn luyện (giáo viên) và cá nhân trong phân đội như thế nào?\nA) Thực hiện đúng quy định mang đeo trang bị; bảo đảm đủ trang bị cá nhân cho 100% các đối tượng theo quy định; thống nhất, đồng bộ về chủng loại trong từng đơn vị. Cán bộ huấn luyện (giáo viên) và cá nhân trong phân đội không được mang theo ví trên người khi lên lớp, ôn luyện và luyện tập.\nB) Thực hiện đúng quy định mang đeo trang bị; bảo đảm đủ trang bị cá nhân cho 100% các đối tượng theo quy định; thống nhất, đồng bộ về chủng loại trong từng đơn vị. Cán bộ huấn luyện (giáo viên) và cá nhân trong phân đội không được mang theo điện thoại cá nhân trên người khi lên lớp, ôn luyện và luyện tập.\nC) Thực hiện đúng quy định mang đeo trang bị; bảo đảm đủ trang bị cá nhân cho 100% các đối tượng theo quy định; thống nhất, đồng bộ về chủng loại trong từng đơn vị. Cán bộ huấn luyện (giáo viên) và cá nhân trong phân đội không được mang theo ví, điện thoại cá nhân trên người khi lên lớp, ôn luyện và luyện tập.\nD) Thực hiện đúng quy định mang đeo trang bị; bảo đảm đủ trang bị cá nhân cho 100% các đối tượng theo quy định; thống nhất, đồng bộ về chủng loại trong từng đơn vị. Cán bộ huấn luyện (giáo viên) và cá nhân trong phân đội được mang theo ví, điện thoại cá nhân trên người khi lên lớp, ôn luyện và luyện tập.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 47: Đ/c cho biết theo Chỉ thị số 79/CT-BQP xây dựng đơn vị vững mạnh toàn diện “Mẫu mực, tiêu biểu” trong toàn quân ra đời ngày tháng năm nào? Kết quả kiểm tra nhận thức chính trị như thế nào?\nA) Chỉ thị số 79/CT-BQP xây dựng đơn vị vững mạnh toàn diện “Mẫu mực, tiêu biểu” trong toàn quân ra đời vào ngày 22 tháng 7 năm 2022. Kiểm tra nhận thức chính trị 100% đạt yêu cầu, trong đó có 75% trở lên khá, giỏi.\nB) Chỉ thị số 79/CT-BQP xây dựng đơn vị vững mạnh toàn diện “Mẫu mực, tiêu biểu” trong toàn quân ra đời vào ngày 22 tháng 8 năm 2022. Kiểm tra nhận thức chính trị 100% đạt yêu cầu, trong đó có 75% trở lên khá, giỏi.\nC) Chỉ thị số 79/CT-BQP xây dựng đơn vị vững mạnh toàn diện “Mẫu mực, tiêu biểu” trong toàn quân ra đời vào ngày 22 tháng 7 năm 2022. Kiểm tra nhận thức chính trị 100% đạt yêu cầu, trong đó có 80% trở lên khá, giỏi.\nD) Chỉ thị số 79/CT-BQP xây dựng đơn vị vững mạnh toàn diện “Mẫu mực, tiêu biểu” trong toàn quân ra đời vào ngày 22 tháng 7 năm 2022. Kiểm tra nhận thức chính trị 100% đạt yêu cầu, trong đó có trên 75% trở lên khá, giỏi.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 48: Nội dung tiêu chuẩn 2: Thực hiện nghiêm túc công tác tổ chức lực lượng; huấn luyện và đào tạo giỏi; duy trì nghiêm nề nếp chế độ sẵn sàng chiến đấu trong Chỉ thị số 79/CT-BQP xây dựng đơn vị vững mạnh toàn diện “Mẫu mực, tiêu biểu” quy định như thế nào?\nA) Bảo đảm 100% cán bộ huấn luyện được theo phân cấp, có trên 75% trở lên khá, giỏi, trong đó có 35% trở lên giỏi.\nB) Bảo đảm 100% cán bộ huấn luyện được theo phân cấp, có 75% trở lên khá, giỏi, trong đó có 35% trở lên giỏi.\nC) Bảo đảm 100% cán bộ huấn luyện được theo phân cấp, có 80% trở lên khá, giỏi, trong đó có 35% trở lên giỏi.\nD) Bảo đảm 100% cán bộ huấn luyện được theo phân cấp, có 75% trở lên khá, giỏi, trong đó có 30% trở lên giỏi.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 49: Đồng chí cho biết chỉ tiêu chung của huấn luyện giỏi đối với sỹ quan, QNCN trong Quyết định số 2425/QĐ-TM của BTTM quy định như thế nào?\nA) Huấn luyện tại chức sỹ quan, QNCN 100% đạt yêu cầu, 75% trở lên đạt khá, giỏi.\nB) Huấn luyện tại chức sỹ quan, QNCN 100% đạt yêu cầu, 75% đạt khá, giỏi.\nC) Huấn luyện tại chức sỹ quan, QNCN 98% đạt yêu cầu, 75% trở lên đạt khá, giỏi.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 50: Đồng chí cho biết chỉ tiêu chung của huấn luyện giỏi đối với phân đội trong Quyết định số 2425/QĐ-TM của BTTM quy định như thế nào?\nA) Huấn luyện phân đội 100% nội dung, đề mục kiểm tra đạt yêu cầu, 75% đạt khá giỏi.\nB) Huấn luyện phân đội 100% nội dung, đề mục kiểm tra đạt yêu cầu, 75% trở lên đạt khá giỏi.\nC) Huấn luyện phân đội 100% nội dung, đề mục kiểm tra đạt yêu cầu, 70% trở lên đạt khá giỏi.\nD) Huấn luyện phân đội 100% nội dung, đề mục kiểm tra đạt yêu cầu, 80% trở lên đạt khá giỏi.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 51: Đồng chí cho biết các nguyên tắc trong huấn luyện sắp xếp theo thứ tự như thế nào là đúng?\nA) Cách mạng, khoa học, quần chúng; Thiết thực, chất lượng, hiệu quả; Sẵn sàng chiến đấu; Hệ thống liên tục; Tập trung thống nhất; Thực sự, thực tế; Cấp trên dạy cấp dưới, chỉ huy dạy đơn vị; Từ thấp đến cao.\nB) Cách mạng, khoa học, quần chúng; Thiết thực, chất lượng, hiệu quả; Sẵn sàng chiến đấu; Tập trung thống nhất; Hệ thống liên tục; Thực sự, thực tế; Cấp trên dạy cấp dưới, chỉ huy dạy đơn vị; Từ thấp đến cao.\nC) Cách mạng, khoa học, quần chúng; Thiết thực, chất lượng, hiệu quả; Sẵn sàng chiến đấu; Thực sự, thực tế; Tập trung thống nhất; Hệ thống liên tục; Cấp trên dạy cấp dưới, chỉ huy dạy đơn vị; Từ thấp đến cao.\nD) Cách mạng, khoa học, quần chúng; Thiết thực, chất lượng, hiệu quả; Tập trung thống nhất; Hệ thống liên tục; Thực sự, thực tế; Cấp trên dạy cấp dưới, chỉ huy dạy đơn vị; Từ thấp đến cao.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 52: Đồng chí cho biết Nghị quyết số 1659-NQ/QUTW về nâng cao chất lượng huấn luyện giai đoạn 2023-2030 và những năm tiếp theo của Quân ủy Trung ương, ban hành thời gian nào?\nA) Ngày 20/12/2023.\nB) Ngày 20/12/2022.\nC) Ngày 20/11/2022.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 53: Đồng chí cho biết chỉ tiêu huấn luyện cán bộ theo Nghị quyết số 1659-NQ/QUTW về nâng cao chất lượng huấn luyện giai đoạn 2023-2030 và những năm tiếp theo của Quân ủy Trung ương?\nA) 100% huấn luyện được theo phân cấp, có 80% trở lên khá giỏi, trong đó 35% trở lên giỏi.\nB) 100% huấn luyện được theo phân cấp, có 75% trở lên khá giỏi, trong đó 40% trở lên giỏi.\nC) 100% huấn luyện được theo phân cấp, có 75% trở lên khá giỏi, trong đó 35% trở lên giỏi.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 54: Theo Điều lệ Công tác tham mưu huấn luyện chiến đấu năm 2011, nội dung huấn luyện chiến đấu gồm:\nA) Giáo dục chính trị, pháp luật, một số kiến thức về khoa học xã hội và nhân văn; Huấn luyện quân sự: kỹ thuật, chiến thuật, điều lệnh, thể lực, CH-CN; Huấn luyện công tác hậu cần; Huấn luyện công tác kỹ thuật.\nB) Giáo dục chính trị, pháp luật, một số kiến thức về khoa học xã hội và nhân văn; Huấn luyện quân sự: kỹ thuật, điều lệnh, thể lực, CH-CN; Huấn luyện chiến thuật; Huấn luyện công tác hậu cần; Huấn luyện công tác kỹ thuật.\nC) Giáo dục chính trị, pháp luật, một số kiến thức về khoa học xã hội và nhân văn; Huấn luyện quân sự: kỹ thuật, chiến thuật, thể lực, CH-CN; Huấn luyện điều lệnh; Huấn luyện công tác hậu cần; Huấn luyện công tác kỹ thuật.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 55: Theo Điều lệ Công tác tham mưu tác chiến QĐNDVN năm 2011, công tác tham mưu tác chiến gồm bao nhiêu nội dung:\nA) 10 nội dung.\nB) 11 nội dung.\nC) 12 nội dung.\nD) 13 nội dung.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "D"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 56: Đồng chí cho biết cuộc xung đột Nga - Ucraina bắt đầu từ ngày, tháng, năm nào:\nA) Ngày 24/02/2024.\nB) Ngày 24/02/2023.\nC) Ngày 24/02/2021.\nD) Ngày 24/02/2022.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "D"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 57: Nguyên tắc bố trí trận địa bắn của phân đội SMPK 12,7mm?\nA) Thường bố trí trên các điểm cao, bên sườn phía trước mục tiêu được bảo vệ, cách mục tiêu bảo vệ 200 đến 300m không quá 500m, trên hướng đánh phá chủ yếu của không quân địch.\nB) Thường bố trí trên các điểm cao, bên sườn phía sau mục tiêu được bảo vệ, cách mục tiêu bảo vệ 300 đến 500m không quá 500m, trên hướng đánh phá chủ yếu của không quân địch.\nC) Thường bố trí trên các điểm cao, bên sườn phía sau mục tiêu được bảo vệ, cách mục tiêu bảo vệ 200 đến 300m không quá 500m, trên hướng đánh phá chủ yếu của không quân địch.\nD) Thường bố trí trên các điểm cao, bên sườn phía trước mục tiêu được bảo vệ, cách mục tiêu bảo vệ 300 đến 500m không quá 500m, trên hướng đánh phá chủ yếu của không quân địch.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 58: Hiện nay các đơn vị trong toàn quân xử lý các tình huống tác chiến trên không theo văn bản nào? ban hành ngày tháng năm nào?\nA) Hiện nay các đơn vị trong toàn quân xử lý các tình huống tác chiến trên không theo Chỉ lệnh 750/CL-TM, ngày 11/9/2022 của TTMT.\nB) Hiện nay các đơn vị trong toàn quân xử lý các tình huống tác chiến trên không theo Chỉ lệnh 27/CT-TM, ngày 03/12/2012 của TTMT.\nC) Hiện nay các đơn vị trong toàn quân xử lý các tình huống tác chiến trên không theo Chỉ lệnh 750/CL-TM, ngày 03/12/2021 của TTMT.\nD) Hiện nay các đơn vị trong toàn quân xử lý các tình huống tác chiến trên không theo Chỉ lệnh 750/CL-TM, ngày 11/9/2021 của TTMT.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "D"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 59: Có mấy phương pháp đổ bộ đường không? Nêu tên các phương pháp đó?\nA) Có ba phương pháp đó là hạ cánh trực tiếp, bay treo trên không cách mặt đất 1 đến 2m để quân đổ bộ nhảy xuống, bay treo cách mặt đất 5 đến 10m cho quân xuống bằng thang dây.\nB) Có ba phương pháp đó là hạ cánh trực tiếp, bay treo trên không cách mặt đất 2 đến 3m để quân đổ bộ nhảy xuống, bay treo cách mặt đất 5 đến 10m cho quân xuống bằng thang dây.\nC) Có hai phương pháp đó là hạ cánh trực tiếp, bay treo cách mặt đất 5 đến 10m cho quân xuống bằng thang dây.\nD) Có ba phương pháp đó là hạ cánh trực tiếp, bay treo trên không cách mặt đất 1 đến 2m để quân đổ bộ nhảy xuống, bay treo cách mặt đất 10 đến 15m cho quân xuống bằng thang dây.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 60: Độ cao bắn đón hiệu quả, cự ly bắn đón hiệu quả đối với mục tiêu trên không của SMPK 12,7mm là bao nhiêu?\nA) SMPK 12,7mm có độ cao bắn đón hiệu quả ≤ 1800m, cự ly bắn đón hiệu quả ≤1500m.\nB) SMPK 12,7mm có độ cao bắn đón hiệu quả ≤ 1500m, cự ly bắn đón hiệu quả ≤1000m.\nC) SMPK 12,7mm có độ cao bắn đón hiệu quả ≤ 1000m, cự ly bắn đón hiệu quả ≤1500m.\nD) SMPK 12,7mm có độ cao bắn đón hiệu quả ≤ 1500m, cự ly bắn đón hiệu quả ≤1800m.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "D"
+        ],
+        "score": 10
+      }
+    ]
+  },
+  "Hậu cần - Kỹ thuật": {
+    "topic": "HauCanKyThuat",
+    "level": "Beginner",
+    "totalQuestions": 30,
+    "totalScore": 300,
+    "totalTime": 450,
+    "questions": [
+      {
+        "question": "Câu 1: Công văn số 423/CQK-ĐD ngày 19/3/2024 của Cục Quân khí có bao nhiêu quy định chung về công tác bảo đảm an toàn khi sử dụng vũ khí, khí tài, đạn dược, vật liệu nổ trong huấn luyện, diễn tập, bắn đạn thật?\nA) 6\nB) 7\nC) 8\nD) 9",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 2: Quy định tỉ lệ nổ hạt lửa đạn súng cỡ nhỏ hơn 12,7mm dùng cho huấn luyện là bao nhiêu?\nA) Trên 95%\nB) Từ 80% ÷ 94%\nC) Từ 85% ÷ 95%\nD) Trên 80%",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 3: Đối với súng trung liên, không bắn liên tục quá bao nhiêu phát?\nA) 250 phát\nB) 300 phát\nC) 350 phát\nD) 500 phát",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 4: Khi bắn súng SPG-9, B41 quy định trong phạm vi bao nhiêu sau đuôi nòng súng không có người, chất cháy, chất nổ, vật dễ cháy?\nA) Phạm vi 25m, góc mở 45°\nB) Phạm vi 30m, góc mở 90°\nC) Phạm vi 35m, góc mở 90°\nD) Phạm vi 40m, góc mở 90°",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 5: Đối với khí tài quang học, chỉ được bật nguồn để kiểm tra hiệu chỉnh trong thời gian bao nhiêu?\nA) Không lớn hơn 3 phút\nB) Không lớn hơn 5 phút\nC) Không lớn hơn 7 phút\nD) Không lớn hơn 10 phút",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 6: Khi lắp dây cháy chậm vào ống nổ số 8, khoảng cách dây đưa vào trong ống nổ là bao nhiêu?\nA) 12 - 16 mm\nB) 14 - 18 mm\nC) 16 - 18 mm\nD) 18 - 20 mm",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 7: Quy định nào sai khi sử dụng thuốc nổ, hỏa cụ?\nA) Không thực hiện liên kết kíp nổ với thuốc nổ khi thời tiết có mưa, giông sét\nB) Cho phép dùng thước chuyên dùng, hoặc que để đo độ sâu khi lắp dây cháy chậm vào ống nổ\nC) Xử lý tại chỗ lượng nổ phát hỏa nhưng không nổ, tuyệt đối không được thu gom, vận chuyển đi nơi khác\nD) Thuốc nổ và kíp không để một người mang cùng một lúc hoặc chở cùng một xe, không mang theo vật chất phát ra lửa hoặc chất dễ cháy",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 8: Phương pháp xử lý đạn SPG-9, B41 khi phát hỏa không nổ?\nA) Nếu phát hỏa không nổ, sau một phút phát hỏa lại mà vẫn không nổ, phải đợi từ 3-5 phút thì mới được lấy đạn ra khỏi nòng súng.\nB) Nếu phát hỏa không nổ, sau một phút phát hỏa lại, quá ba lần mà vẫn không nổ, phải đợi từ 3-5 phút thì mới được lấy đạn ra khỏi nòng súng.\nC) Nếu phát hỏa không nổ, sau một phút phát hỏa lại, quá ba lần mà vẫn không nổ, phải đợi từ 5-7 phút thì mới được lấy đạn ra khỏi nòng súng.\nD) Nếu phát hỏa không nổ, phải đợi từ 3-5 phút thì mới được lấy đạn ra khỏi nòng súng.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 9: Điều 146, Điều lệnh quản lý bộ đội năm 2015 quy định như thế nào về phân cấp kiểm tra, quản lý vũ khí, trang bị?\nA) Đại đội trưởng và tương đương mỗi tuần phải kiểm tra một trung đội\nB) Đại đội trưởng và tương đương mỗi tuần phải kiểm tra ít nhất một trung đội\nC) Đại đội trưởng và tương đương mỗi tháng phải kiểm tra ít nhất một trung đội\nD) Đại đội trưởng và tương đương mỗi tuần phải kiểm tra ít nhất một trung đội và tiểu đội hỏa lực",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 10: Chỉ thị 33/CT-TM ngày 22/9/2009 của Tổng Tham mưu trưởng quy định về nội dung gì?\nA) Chỉ thị về việc quản lý, sử dụng đạn sẵn sàng chiến đấu.\nB) Chỉ thị về việc quản lý, sử dụng vũ khí, đạn sẵn sàng chiến đấu.\nC) Chỉ thị về việc sử dụng vũ khí, đạn sẵn sàng chiến đấu.\nD) Chỉ thị về việc quản lý, sử dụng vũ khí sẵn sàng chiến đấu.",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 11: Quân nhân mắc ghẻ có các biểu hiện nào sau đây?\nA) Ngứa nhiều về đêm\nB) Mụn nước, đường hang ở kẽ tay\nC) Vết xước gãi, trợt do gãi\nD) Cả 4 đáp án trên",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "D"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 12: Bệnh nào sau đây không lây qua đường tiếp xúc?\nA) Ghẻ\nB) Hắc lào\nC) Lang ben\nD) Viêm da cơ địa",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "D"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 13: Khi bị rắn cắn không nên xử lý cấp cứu như thế nào?\nA) Băng ép cố định nếu không phải họ rắn lục\nB) Tháo bỏ nhẫn, nới quần áo\nC) Động viên quân nhân bình tĩnh\nD) Ga rô ngay",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "D"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 14: Khám sức khoẻ định kỳ cho HSQ-CS do cấp nào tổ chức?\nA) Đại đội quân y\nB) Tiểu đoàn\nC) Trung đoàn\nD) Sư đoàn",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 15: Khám sức khoẻ định kỳ cho cấp trung tá trở xuống và CNVCQP do cấp nào tổ chức?\nA) Quân khu\nB) Sư đoàn\nC) Trung đoàn\nD) Tiểu đoàn",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 16: Bệnh nào không do nấm gây ra?\nA) Hắc lào\nB) Lang ben\nC) Ghẻ\nD) Nấm da đầu",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 17: Triệu chứng nào không phải của Hắc lào?\nA) Đám đỏ hình tròn như đồng xu\nB) Hay bị ở vùng nếp, kẽ cơ thể\nC) Ngứa nhiều khi ra mồ hôi\nD) Mụn nước và đường hang",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "D"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 18: Dấu hiệu nhận biết say nắng say nóng?\nA) Tăng thân nhiệt\nB) Đau đầu, đau cơ, chuột rút\nC) Làm việc trong môi trường nắng, nóng kéo dài\nD) Cả 3 đáp án trên",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "D"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 19: Nhận biết ngừng tim phổi có dấu hiệu nào?\nA) Không mở mắt\nB) Ngưng thở hoặc thở ngáp\nC) Hỏi đáp trả lời sai\nD) Không nắm được tay",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 20: Biện pháp nào sau đây không phải phòng bệnh ngoài da?\nA) Giữ vệ sinh cá nhân\nB) Không dùng chung quần áo, khăn mặt, giày dép\nC) Uống thuốc dự phòng\nD) Giặt chăn, màn thường xuyên",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 21: Theo Hướng dẫn số 168/HD-SĐ ngày 04/02/2025 công tác bảo đảm Quân nhu năm 2025 của Sư đoàn, diện tích chuồng trại được quy định?\nA) Chuồng lợn: 1,2m2/người; chuồng gia cầm: 1,25m2/người trở lên; chuồng bò: 0,3m2/người trở lên\nB) Chuồng lợn: 1 m2/người; chuồng gia cầm: 1,5m2/người trở lên; chuồng bò: 0,3m2/người trở lên\nC) Chuồng lợn: 1,1m2/người; chuồng gia cầm: 1,5m2/người trở lên; chuồng bò: 0,25m2/người trở lên",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 22: Nguyên tắc cơ bản trong phòng, chống dịch bệnh gia súc, gia cầm được quán triệt là gì?\nA) Điều trị là chính\nB) Phòng bệnh là chính\nC) Khoanh vùng là chính",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 23: Theo Hướng dẫn số 168/HD-SĐ ngày 04/02/2025 công tác bảo đảm Quân nhu năm 2025 của Sư đoàn, quy định chỉ tiêu số lượng gia cầm đẻ là?\nA) 1 người có 1 con\nB) 5 người có 3 con\nC) 1 người có 2 con",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 24: Nội dung “3 sạch” trong phòng, chống dịch bệnh bao gồm những yếu tố nào?\nA) Chuồng sạch – con sạch – người sạch\nB) Chuồng sạch – thức ăn sạch – môi trường sạch\nC) Chuồng sạch – nước sạch – con giống sạch",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 25: Biện pháp nào được xác định là then chốt nhằm ngăn chặn dịch bệnh xâm nhập từ bên ngoài?\nA) Phun sát trùng định kỳ\nB) Tiêm phòng đầy đủ\nC) Cách ly vật nuôi nhập mới 10–14 ngày",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "C"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 26: Chuồng trại chăn nuôi phải bảo đảm tiêu chí nào sau đây?\nA) Cao – rộng – kín\nB) Khô – sạch – thoáng – ấm\nC) Gần bếp ăn – tiện quản lý",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 27: Nội dung nào không được đưa vào hạch toán doanh thu của tháng trước khi chuyển kỳ sau?\nA) Số lượng vật nuôi tồn chưa thu hoạch\nB) Chi phí thức ăn đã sử dụng\nC) Sản lượng đã thu hoạch",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 28: Nội dung nào sau đây không đúng với yêu cầu bố trí khu chăn nuôi?\nA) Tách biệt lợn – gia cầm – bò\nB) Bố trí chuồng nuôi gần nhau để dễ quản lý\nC) Bố trí hố sát trùng trước cửa chuồng",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "B"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 29: Thông tư 96/2025/TT-BQP ngày 25/8/2025 của Bộ Quốc phòng: Nhiệt lượng quy định đối với mức ăn cơ bản bộ binh là bao nhiêu?\nA) 3.200 Kcal\nB) 3.300 Kcal\nC) 3.400 Kcal",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      },
+      {
+        "question": "Câu 30: Nội dung “5 không” trong phòng, chống dịch bệnh gia súc, gia cầm gồm những nội dung nào sau đây?\nA) Không giấu dịch; không bán chạy; không giết mổ; không vứt xác; không vận chuyển vật nuôi bệnh\nB) Không giấu dịch; không vận chuyển; không điều trị; không chăn nuôi tiếp; không báo cáo\nC) Không nhập giống mới; không sử dụng thức ăn thừa; không nuôi chung; không giết mổ; không vận chuyển",
+        "image": "",
+        "choices": [
+          "A",
+          "B",
+          "C"
+        ],
+        "type": "MCQs",
+        "correctAnswers": [
+          "A"
+        ],
+        "score": 10
+      }
+    ]
+  }
+}

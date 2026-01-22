@@ -9,7 +9,7 @@ interface ResultOverviewProps {
 }
 
 const ResultOverview: FC<ResultOverviewProps> = ({ result }) => {
-  const { quizDetails, endTime } = useQuiz()
+  const { quizDetails, endTime, activeTotalQuestions, activeTotalScore } = useQuiz()
 
   const totalQuestionAttempted = result.length
 
@@ -19,24 +19,30 @@ const ResultOverview: FC<ResultOverviewProps> = ({ result }) => {
 
   // Passed if 60 or more than 60% marks
   const calculateStatus =
-    (obtainedScore / quizDetails.totalScore) * 100 >= 60 ? 'Passed' : 'Failed'
+    activeTotalScore > 0 && (obtainedScore / activeTotalScore) * 100 >= 60
+      ? 'Đạt'
+      : 'Chưa đạt'
 
   return (
     <div className="mb-7 text-center md:mb-18">
       <p className="mt-4 text-lg font-medium">
-        You attempted questions:{' '}
+        Bạn đã làm:{' '}
         <HighlightedText> {totalQuestionAttempted} </HighlightedText>/{' '}
-        {quizDetails.totalQuestions}
+        {activeTotalQuestions}
       </p>
       <p className="mt-4 text-lg font-medium">
-        Score secured:<HighlightedText> {obtainedScore} </HighlightedText>/{' '}
-        {quizDetails.totalScore}
+        Điểm đạt được:<HighlightedText> {obtainedScore} </HighlightedText>/{' '}
+        {activeTotalScore}
       </p>
       <p className="mt-4 text-lg font-medium">
-        Time Spent:<HighlightedText> {convertSeconds(endTime)} </HighlightedText>
+        Thời gian làm bài:<HighlightedText> {convertSeconds(endTime)} </HighlightedText>
       </p>
       <p className="mt-4 text-lg font-medium">
-        Status:<HighlightedText> {calculateStatus}</HighlightedText>
+        Trạng thái:<HighlightedText> {calculateStatus}</HighlightedText>
+      </p>
+      <p className="mt-4 text-lg font-medium">
+        Số câu đúng:
+        <HighlightedText> {result.filter((item) => item.isMatch).length} </HighlightedText>
       </p>
     </div>
   )

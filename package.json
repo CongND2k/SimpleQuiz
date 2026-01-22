@@ -4,11 +4,19 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "main": "electron/main.cjs",
   "scripts": {
-    "dev": "vite --host",
-    "build": "tsc -b && vite build",
+    "dev": "concurrently -k \"vite --port 5173\" \"wait-on tcp:5173 && electron .\"",
+    "build": "vite build",
+    "preview": "vite preview --port 5173",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder",
+    "dist:win:portable": "electron-builder --win portable",
+    "dist:win": "electron-builder --win nsis",
+    "dist:mac:zip": "electron-builder --mac zip",
+    "dist:linux:appimage": "electron-builder --linux AppImage",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "quiz:data": "node scripts/generate-quiz-data.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.4",
@@ -32,7 +40,23 @@
     "prettier-plugin-tailwindcss": "^0.6.11",
     "typescript": "~5.7.2",
     "typescript-eslint": "^8.24.1",
+    "concurrently": "^9.1.2",
+    "cross-env": "^7.0.3",
+    "electron": "^35.1.2",
+    "electron-builder": "^25.1.8",
     "vite": "^6.2.0",
-    "vite-plugin-svgr": "^4.3.0"
+    "vite-plugin-svgr": "^4.3.0",
+    "wait-on": "^8.0.3"
+  },
+  "build": {
+    "appId": "com.xeven.quiz",
+    "productName": "Xeven Quiz",
+    "files": [
+      "dist/**",
+      "electron/**"
+    ],
+    "directories": {
+      "buildResources": "public"
+    }
   }
 }

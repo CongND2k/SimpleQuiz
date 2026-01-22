@@ -88,7 +88,7 @@ const ResultScreen: FC = () => {
                     'mt-[10px] mr-[10px] flex justify-end text-base font-medium md:mt-1 md:mr-0 md:inline',
                     isMatch ? 'text-success' : 'text-danger',
                   )}
-                >{`Score ${isMatch ? score : 0}`}</span>
+                >{`Điểm ${isMatch ? score : 0}`}</span>
               </div>
             )
           },
@@ -96,7 +96,7 @@ const ResultScreen: FC = () => {
       </div>
       <Flex flxEnd>
         <Button
-          text="RETRY"
+          text="LÀM LẠI"
           onClick={onClickRetry}
           icon={<Refresh />}
           iconPosition="left"

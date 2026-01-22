@@ -1,0 +1,249 @@
+{
+  "topic": "HauCanKyThuat",
+  "level": "Beginner",
+  "totalQuestions": 30,
+  "totalScore": 300,
+  "totalTime": 450,
+  "questions": [
+    {
+      "question": "Câu 1: Công văn số 423/CQK-ĐD ngày 19/3/2024 của Cục Quân khí có bao nhiêu quy định chung về công tác bảo đảm an toàn khi sử dụng vũ khí, khí tài, đạn dược, vật liệu nổ trong huấn luyện, diễn tập, bắn đạn thật?\nA) 6\nB) 7\nC) 8\nD) 9",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["B"],
+      "score": 10
+    },
+    {
+      "question": "Câu 2: Quy định tỉ lệ nổ hạt lửa đạn súng cỡ nhỏ hơn 12,7mm dùng cho huấn luyện là bao nhiêu?\nA) Trên 95%\nB) Từ 80% ÷ 94%\nC) Từ 85% ÷ 95%\nD) Trên 80%",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["B"],
+      "score": 10
+    },
+    {
+      "question": "Câu 3: Đối với súng trung liên, không bắn liên tục quá bao nhiêu phát?\nA) 250 phát\nB) 300 phát\nC) 350 phát\nD) 500 phát",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["B"],
+      "score": 10
+    },
+    {
+      "question": "Câu 4: Khi bắn súng SPG-9, B41 quy định trong phạm vi bao nhiêu sau đuôi nòng súng không có người, chất cháy, chất nổ, vật dễ cháy?\nA) Phạm vi 25m, góc mở 45°\nB) Phạm vi 30m, góc mở 90°\nC) Phạm vi 35m, góc mở 90°\nD) Phạm vi 40m, góc mở 90°",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["B"],
+      "score": 10
+    },
+    {
+      "question": "Câu 5: Đối với khí tài quang học, chỉ được bật nguồn để kiểm tra hiệu chỉnh trong thời gian bao nhiêu?\nA) Không lớn hơn 3 phút\nB) Không lớn hơn 5 phút\nC) Không lớn hơn 7 phút\nD) Không lớn hơn 10 phút",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["B"],
+      "score": 10
+    },
+    {
+      "question": "Câu 6: Khi lắp dây cháy chậm vào ống nổ số 8, khoảng cách dây đưa vào trong ống nổ là bao nhiêu?\nA) 12 - 16 mm\nB) 14 - 18 mm\nC) 16 - 18 mm\nD) 18 - 20 mm",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["B"],
+      "score": 10
+    },
+    {
+      "question": "Câu 7: Quy định nào sai khi sử dụng thuốc nổ, hỏa cụ?\nA) Không thực hiện liên kết kíp nổ với thuốc nổ khi thời tiết có mưa, giông sét\nB) Cho phép dùng thước chuyên dùng, hoặc que để đo độ sâu khi lắp dây cháy chậm vào ống nổ\nC) Xử lý tại chỗ lượng nổ phát hỏa nhưng không nổ, tuyệt đối không được thu gom, vận chuyển đi nơi khác\nD) Thuốc nổ và kíp không để một người mang cùng một lúc hoặc chở cùng một xe, không mang theo vật chất phát ra lửa hoặc chất dễ cháy",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["B"],
+      "score": 10
+    },
+    {
+      "question": "Câu 8: Phương pháp xử lý đạn SPG-9, B41 khi phát hỏa không nổ?\nA) Nếu phát hỏa không nổ, sau một phút phát hỏa lại mà vẫn không nổ, phải đợi từ 3-5 phút thì mới được lấy đạn ra khỏi nòng súng.\nB) Nếu phát hỏa không nổ, sau một phút phát hỏa lại, quá ba lần mà vẫn không nổ, phải đợi từ 3-5 phút thì mới được lấy đạn ra khỏi nòng súng.\nC) Nếu phát hỏa không nổ, sau một phút phát hỏa lại, quá ba lần mà vẫn không nổ, phải đợi từ 5-7 phút thì mới được lấy đạn ra khỏi nòng súng.\nD) Nếu phát hỏa không nổ, phải đợi từ 3-5 phút thì mới được lấy đạn ra khỏi nòng súng.",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["B"],
+      "score": 10
+    },
+    {
+      "question": "Câu 9: Điều 146, Điều lệnh quản lý bộ đội năm 2015 quy định như thế nào về phân cấp kiểm tra, quản lý vũ khí, trang bị?\nA) Đại đội trưởng và tương đương mỗi tuần phải kiểm tra một trung đội\nB) Đại đội trưởng và tương đương mỗi tuần phải kiểm tra ít nhất một trung đội\nC) Đại đội trưởng và tương đương mỗi tháng phải kiểm tra ít nhất một trung đội\nD) Đại đội trưởng và tương đương mỗi tuần phải kiểm tra ít nhất một trung đội và tiểu đội hỏa lực",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["B"],
+      "score": 10
+    },
+    {
+      "question": "Câu 10: Chỉ thị 33/CT-TM ngày 22/9/2009 của Tổng Tham mưu trưởng quy định về nội dung gì?\nA) Chỉ thị về việc quản lý, sử dụng đạn sẵn sàng chiến đấu.\nB) Chỉ thị về việc quản lý, sử dụng vũ khí, đạn sẵn sàng chiến đấu.\nC) Chỉ thị về việc sử dụng vũ khí, đạn sẵn sàng chiến đấu.\nD) Chỉ thị về việc quản lý, sử dụng vũ khí sẵn sàng chiến đấu.",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["B"],
+      "score": 10
+    },
+    {
+      "question": "Câu 11: Quân nhân mắc ghẻ có các biểu hiện nào sau đây?\nA) Ngứa nhiều về đêm\nB) Mụn nước, đường hang ở kẽ tay\nC) Vết xước gãi, trợt do gãi\nD) Cả 4 đáp án trên",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["D"],
+      "score": 10
+    },
+    {
+      "question": "Câu 12: Bệnh nào sau đây không lây qua đường tiếp xúc?\nA) Ghẻ\nB) Hắc lào\nC) Lang ben\nD) Viêm da cơ địa",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["D"],
+      "score": 10
+    },
+    {
+      "question": "Câu 13: Khi bị rắn cắn không nên xử lý cấp cứu như thế nào?\nA) Băng ép cố định nếu không phải họ rắn lục\nB) Tháo bỏ nhẫn, nới quần áo\nC) Động viên quân nhân bình tĩnh\nD) Ga rô ngay",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["D"],
+      "score": 10
+    },
+    {
+      "question": "Câu 14: Khám sức khoẻ định kỳ cho HSQ-CS do cấp nào tổ chức?\nA) Đại đội quân y\nB) Tiểu đoàn\nC) Trung đoàn\nD) Sư đoàn",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["C"],
+      "score": 10
+    },
+    {
+      "question": "Câu 15: Khám sức khoẻ định kỳ cho cấp trung tá trở xuống và CNVCQP do cấp nào tổ chức?\nA) Quân khu\nB) Sư đoàn\nC) Trung đoàn\nD) Tiểu đoàn",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["B"],
+      "score": 10
+    },
+    {
+      "question": "Câu 16: Bệnh nào không do nấm gây ra?\nA) Hắc lào\nB) Lang ben\nC) Ghẻ\nD) Nấm da đầu",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["C"],
+      "score": 10
+    },
+    {
+      "question": "Câu 17: Triệu chứng nào không phải của Hắc lào?\nA) Đám đỏ hình tròn như đồng xu\nB) Hay bị ở vùng nếp, kẽ cơ thể\nC) Ngứa nhiều khi ra mồ hôi\nD) Mụn nước và đường hang",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["D"],
+      "score": 10
+    },
+    {
+      "question": "Câu 18: Dấu hiệu nhận biết say nắng say nóng?\nA) Tăng thân nhiệt\nB) Đau đầu, đau cơ, chuột rút\nC) Làm việc trong môi trường nắng, nóng kéo dài\nD) Cả 3 đáp án trên",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["D"],
+      "score": 10
+    },
+    {
+      "question": "Câu 19: Nhận biết ngừng tim phổi có dấu hiệu nào?\nA) Không mở mắt\nB) Ngưng thở hoặc thở ngáp\nC) Hỏi đáp trả lời sai\nD) Không nắm được tay",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["B"],
+      "score": 10
+    },
+    {
+      "question": "Câu 20: Biện pháp nào sau đây không phải phòng bệnh ngoài da?\nA) Giữ vệ sinh cá nhân\nB) Không dùng chung quần áo, khăn mặt, giày dép\nC) Uống thuốc dự phòng\nD) Giặt chăn, màn thường xuyên",
+      "image": "",
+      "choices": ["A", "B", "C", "D"],
+      "type": "MCQs",
+      "correctAnswers": ["C"],
+      "score": 10
+    },
+    {
+      "question": "Câu 21: Theo Hướng dẫn số 168/HD-SĐ ngày 04/02/2025 công tác bảo đảm Quân nhu năm 2025 của Sư đoàn, diện tích chuồng trại được quy định?\nA) Chuồng lợn: 1,2m2/người; chuồng gia cầm: 1,25m2/người trở lên; chuồng bò: 0,3m2/người trở lên\nB) Chuồng lợn: 1 m2/người; chuồng gia cầm: 1,5m2/người trở lên; chuồng bò: 0,3m2/người trở lên\nC) Chuồng lợn: 1,1m2/người; chuồng gia cầm: 1,5m2/người trở lên; chuồng bò: 0,25m2/người trở lên",
+      "image": "",
+      "choices": ["A", "B", "C"],
+      "type": "MCQs",
+      "correctAnswers": ["C"],
+      "score": 10
+    },
+    {
+      "question": "Câu 22: Nguyên tắc cơ bản trong phòng, chống dịch bệnh gia súc, gia cầm được quán triệt là gì?\nA) Điều trị là chính\nB) Phòng bệnh là chính\nC) Khoanh vùng là chính",
+      "image": "",
+      "choices": ["A", "B", "C"],
+      "type": "MCQs",
+      "correctAnswers": ["B"],
+      "score": 10
+    },
+    {
+      "question": "Câu 23: Theo Hướng dẫn số 168/HD-SĐ ngày 04/02/2025 công tác bảo đảm Quân nhu năm 2025 của Sư đoàn, quy định chỉ tiêu số lượng gia cầm đẻ là?\nA) 1 người có 1 con\nB) 5 người có 3 con\nC) 1 người có 2 con",
+      "image": "",
+      "choices": ["A", "B", "C"],
+      "type": "MCQs",
+      "correctAnswers": ["A"],
+      "score": 10
+    },
+    {
+      "question": "Câu 24: Nội dung “3 sạch” trong phòng, chống dịch bệnh bao gồm những yếu tố nào?\nA) Chuồng sạch – con sạch – người sạch\nB) Chuồng sạch – thức ăn sạch – môi trường sạch\nC) Chuồng sạch – nước sạch – con giống sạch",
+      "image": "",
+      "choices": ["A", "B", "C"],
+      "type": "MCQs",
+      "correctAnswers": ["C"],
+      "score": 10
+    },
+    {
+      "question": "Câu 25: Biện pháp nào được xác định là then chốt nhằm ngăn chặn dịch bệnh xâm nhập từ bên ngoài?\nA) Phun sát trùng định kỳ\nB) Tiêm phòng đầy đủ\nC) Cách ly vật nuôi nhập mới 10–14 ngày",
+      "image": "",
+      "choices": ["A", "B", "C"],
+      "type": "MCQs",
+      "correctAnswers": ["C"],
+      "score": 10
+    },
+    {
+      "question": "Câu 26: Chuồng trại chăn nuôi phải bảo đảm tiêu chí nào sau đây?\nA) Cao – rộng – kín\nB) Khô – sạch – thoáng – ấm\nC) Gần bếp ăn – tiện quản lý",
+      "image": "",
+      "choices": ["A", "B", "C"],
+      "type": "MCQs",
+      "correctAnswers": ["B"],
+      "score": 10
+    },
+    {
+      "question": "Câu 27: Nội dung nào không được đưa vào hạch toán doanh thu của tháng trước khi chuyển kỳ sau?\nA) Số lượng vật nuôi tồn chưa thu hoạch\nB) Chi phí thức ăn đã sử dụng\nC) Sản lượng đã thu hoạch",
+      "image": "",
+      "choices": ["A", "B", "C"],
+      "type": "MCQs",
+      "correctAnswers": ["A"],
+      "score": 10
+    },
+    {
+      "question": "Câu 28: Nội dung nào sau đây không đúng với yêu cầu bố trí khu chăn nuôi?\nA) Tách biệt lợn – gia cầm – bò\nB) Bố trí chuồng nuôi gần nhau để dễ quản lý\nC) Bố trí hố sát trùng trước cửa chuồng",
+      "image": "",
+      "choices": ["A", "B", "C"],
+      "type": "MCQs",
+      "correctAnswers": ["B"],
+      "score": 10
+    },
+    {
+      "question": "Câu 29: Thông tư 96/2025/TT-BQP ngày 25/8/2025 của Bộ Quốc phòng: Nhiệt lượng quy định đối với mức ăn cơ bản bộ binh là bao nhiêu?\nA) 3.200 Kcal\nB) 3.300 Kcal\nC) 3.400 Kcal",
+      "image": "",
+      "choices": ["A", "B", "C"],
+      "type": "MCQs",
+      "correctAnswers": ["A"],
+      "score": 10
+    },
+    {
+      "question": "Câu 30: Nội dung “5 không” trong phòng, chống dịch bệnh gia súc, gia cầm gồm những nội dung nào sau đây?\nA) Không giấu dịch; không bán chạy; không giết mổ; không vứt xác; không vận chuyển vật nuôi bệnh\nB) Không giấu dịch; không vận chuyển; không điều trị; không chăn nuôi tiếp; không báo cáo\nC) Không nhập giống mới; không sử dụng thức ăn thừa; không nuôi chung; không giết mổ; không vận chuyển",
+      "image": "",
+      "choices": ["A", "B", "C"],
+      "type": "MCQs",
+      "correctAnswers": ["A"],
+      "score": 10
+    }
+  ]
+}

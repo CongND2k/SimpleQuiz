@@ -9,7 +9,7 @@ interface RightAnswerProps {
 const RightAnswer: FC<RightAnswerProps> = ({ correctAnswers, choices }) => {
   return (
     <p className="text-darker-grey mt-4 text-lg leading-[1.2] font-normal">
-      {`Right ${correctAnswers.length < 2 ? 'Answer' : 'Answers'}: `}
+      {`Đáp án đúng${correctAnswers.length < 2 ? '' : ''}: `}
       {correctAnswers.map((item: string, index: number) => {
         const label = String.fromCharCode(65 + choices.indexOf(item))
 
